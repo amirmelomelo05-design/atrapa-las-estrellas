@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego: Atrapa la Estrella</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>Atrapa la Estrella</h1>
+      <p>Usa las flechas para mover tu nave y recoge estrellas. Evita los asteroides.</p>
+    </header>
+
+    <section class="game-panel">
+      <div class="hud">
+        <div>Puntos: <span id="score">0</span></div>
+        <div>Vidas: <span id="lives">3</span></div>
+        <div>Velocidad: <span id="speed">1</span></div>
+      </div>
+      <div class="game-area" id="gameArea">
+        <div class="player" id="player"></div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="startButton">Iniciar juego</button>
+      <button id="resetButton">Reiniciar</button>
+      <p>Controles: Flechas izquierda/derecha o A/D.</p>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+
+<a href="index.html">GameOverBro</a>
+
+</body>
+</html>
